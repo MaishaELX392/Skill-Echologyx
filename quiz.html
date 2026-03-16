@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Echologyx - Knowledge Assessment</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="main-container tech-page">
+        <section class="content-side">
+            <div class="logo"></div>
+
+            <div class="hero-content">
+                <div class="graphic-wrapper">
+                    <img src="" alt="Tech Logo" class="tech-logo" id="tech-logo">
+                </div>
+            </div>
+        </section>
+
+        <section class="image-side question-section">
+            <div class="question-container">
+
+                <div class="progress-wrapper">
+                    <span class="step-label" id="role-label">Development</span>
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="progress-fill"></div>
+                    </div>
+                </div>
+
+                <div class="content-body">
+                    <h1 class="tech-title" id="tech-title">Loading...</h1>
+                    <p class="tech-description" id="tech-description"></p>
+
+                    <h2 class="question-text" id="question-text"></h2>
+
+                    <div class="button-group">
+                        <button class="btn btn-dark" onclick="handleAnswer('Yes')">Yes</button>
+                        <button class="btn btn-outline" onclick="handleAnswer('No')">No</button>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>Copyright &copy; 2022 ECHOLOGYX. All rights reserved</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
